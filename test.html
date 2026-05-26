@@ -1,0 +1,64 @@
+<head>
+    <link rel="stylesheet" href="test.css">
+</head>
+
+<header>
+    <h1>TNG CAFE</h1>
+    <p>心安らぐ一杯をあなたに</p>
+
+<nav>
+    <ul>
+        <li><a href="#section1">About Us</a></li>
+        <li><a href="#section2">Menu</a></li>
+        <li><a href="#section3">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+
+    <section id="section1">
+        <h2>About Us</h2>
+        <p>TNG Cafeは自然の香りに包まれたリラックス空間を提供しています。<br>
+        自家焙煎コーヒーと手作りスイーツで、穏やかな時間をお過ごしください。</p>  
+        <img src="cafe_mark.png" alt="カフェの写真">
+    </section> 
+
+    <section id="section2"> 
+        <h2>Menu</h2>
+
+        <div class="menu-images">
+            <div class="menu-card">
+                <img src="coffee01_blend.png" alt="ブレンドコーヒー">
+            </div>
+
+            <div class="menu-card">
+                <img src="sweets_cheesecake.png" alt="ベイクドチーズケーキ">
+            </div>
+            
+            <div class="menu-card">
+                <img src="coffee06_cafelatte.png" alt="カフェラテ">
+            </div>
+        </div>
+    </section>
+    <section id="section3">
+        <h2>Contact</h2>
+        <form action="submit.php" method="POST">
+            <label for="name">お名前：</label>
+            <input type="text" name="username" id="name">
+
+            <label for="email">メールアドレス：</label>
+            <input type="email" name="email" id="email">
+
+            <label for="message">お問い合わせ内容：</label>
+            <textarea name="message" id="message" rows="5" cols="30"></textarea>
+
+            <button type="submit">送信</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 20oo TNG Cafe</p>
+</footer>
